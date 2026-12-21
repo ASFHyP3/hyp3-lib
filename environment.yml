@@ -16,6 +16,7 @@ dependencies:
   - scipy
   - statsmodels
   - urllib3
+  - pystac
   # For packaging, and testing
   - python-build
   - setuptools
